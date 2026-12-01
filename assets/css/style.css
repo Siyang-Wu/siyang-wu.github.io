@@ -425,15 +425,6 @@ main section {
   scroll-margin-top: 32px;
 }
 
-.eyebrow {
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin: 0 0 8px;
-}
-
 .intro {
   font-size: 18.5px;
   line-height: 1.82;
