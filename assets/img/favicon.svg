@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SW monogram">
+  <style>
+    rect { fill: #003366; }
+    text { fill: #f8fafc; font-family: Georgia, "Times New Roman", serif; font-weight: 600; font-size: 27px; letter-spacing: 1px; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #164b80; }
+      text { fill: #f8fafc; }
+    }
+  </style>
+  <rect width="64" height="64" rx="14" />
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle">SW</text>
+</svg>
