@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Siyang Wu is a Research Assistant at HKUST(GZ), working on quantum optimization algorithms and graphical models for quantum decoding.">
+  <meta name="description" content="Siyang Wu is a Research Assistant at HKUST(GZ), advised by Prof. Yuwen Huang, working on graphical models for quantum decoding and quantum optimization algorithms.">
   <meta name="author" content="Siyang Wu">
   <link rel="canonical" href="https://siyang-wu.github.io/">
 
   <!-- Open Graph Metadata -->
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Siyang Wu | Academic Homepage">
-  <meta property="og:description" content="Research Assistant at HKUST(GZ), researching quantum optimization algorithms and graphical models for quantum decoding.">
+  <meta property="og:description" content="Research Assistant at HKUST(GZ), researching graphical models for quantum decoding and quantum optimization algorithms.">
   <meta property="og:url" content="https://siyang-wu.github.io/">
 
   <title>Siyang Wu | Academic Homepage</title>
@@ -58,90 +58,121 @@
       "https://github.com/Siyang-Wu"
     ],
     "knowsAbout": [
-      "Quantum Optimization Algorithms",
       "Graphical Models for Quantum Decoding",
       "Factor Graphs",
+      "Quantum Optimization Algorithms",
       "Quantum Machine Learning"
     ]
   }
   </script>
 </head>
 <body>
-  <a class="skip" href="#overview">Skip to content</a>
+  <a class="skip" href="#welcome">Skip to content</a>
 
-  <div class="layout">
-    <!-- ==================== Left Sidebar ==================== -->
-    <header class="profile">
-      <img class="avatar" src="assets/img/avatar.png" width="96" height="96" alt="Siyang Wu avatar">
-      <h1>Siyang Wu</h1>
-      <p class="role">Research Assistant</p>
-      <p class="role-sub">Incoming Ph.D. (Jan 2027)</p>
-
-      <p class="affiliation">
-        <a href="https://dsa.hkust-gz.edu.cn/">Data Science and Analytics Thrust</a><br>
-        <a href="https://infh.hkust-gz.edu.cn/">Information Hub</a><br>
-        <a href="https://www.hkust-gz.edu.cn/">HKUST (Guangzhou)</a>
-      </p>
-
-      <div class="profile-links" aria-label="External profiles">
-        <a href="mailto:siyangw.physics@gmail.com">Email</a>
-        <a href="https://orcid.org/0009-0008-3383-6089" rel="me">ORCID ↗</a>
-        <a href="https://github.com/Siyang-Wu" rel="me">GitHub ↗</a>
+  <!-- ==================== Sticky Top Masthead ==================== -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a class="topbar-brand" href="index.html">Homepage</a>
+        <nav class="topbar-nav" aria-label="Section navigation">
+          <a href="#welcome" class="is-active" aria-current="location">Welcome</a>
+          <a href="#publications">Publications</a>
+          <a href="#presentations">Presentations</a>
+          <a href="#education">Education</a>
+          <a href="#honors">Honors and Awards</a>
+          <a href="#about">About Me</a>
+        </nav>
       </div>
 
-      <nav class="site-nav" aria-label="Main navigation">
-        <a href="#overview" class="is-active" aria-current="location">Overview</a>
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
-        <a href="#presentations">Presentations</a>
-        <a href="#education">Education</a>
-        <a href="#about">About me</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <div class="appearance-bar" aria-label="Appearance preferences">
-        <div class="palette-group" role="group" aria-label="Accent color palette">
-          <span class="palette-label">Palette</span>
-          <button class="swatch swatch-ust-blue" type="button" data-set-palette="ust-blue" aria-pressed="true" title="HKUST Blue · 科大蓝"></button>
-          <button class="swatch swatch-ust-gold" type="button" data-set-palette="ust-gold" aria-pressed="false" title="HKUST Gold · 科大金"></button>
-          <button class="swatch swatch-sdu-red" type="button" data-set-palette="sdu-red" aria-pressed="false" title="SDU Red · 山大红"></button>
+      <div class="topbar-right">
+        <!--
+        ======================================================================
+        MULTI-PAGE EXTENSION SLOT (uncomment when adding subpages like Notes):
+        <nav class="topbar-pages" aria-label="Subpages">
+          <a class="page-link" href="notes/index.html">Notes</a>
+        </nav>
+        ======================================================================
+        -->
+        <div class="appearance-controls" aria-label="Appearance preferences">
+          <div class="palette-group" role="group" aria-label="University color palette">
+            <button class="swatch swatch-ust-blue" type="button" data-set-palette="ust-blue" aria-pressed="true" title="HKUST Blue · 科大蓝"></button>
+            <button class="swatch swatch-ust-gold" type="button" data-set-palette="ust-gold" aria-pressed="false" title="HKUST Gold · 科大金"></button>
+            <button class="swatch swatch-sdu-red" type="button" data-set-palette="sdu-red" aria-pressed="false" title="SDU Red · 山大红"></button>
+          </div>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle dark or light mode">
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <span id="theme-toggle-label">Dark</span>
+          </button>
         </div>
-        <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle dark or light mode">
-          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-          <span id="theme-toggle-label">Dark</span>
-        </button>
       </div>
-    </header>
+    </div>
+  </header>
+
+  <div class="page-shell">
+    <!-- ==================== Sticky Left Profile Box ==================== -->
+    <aside class="profile-card" aria-label="Profile card">
+      <img class="avatar" src="assets/img/avatar.png" width="168" height="168" alt="Siyang Wu avatar">
+      <div class="profile-info">
+        <h1 class="profile-name">Siyang Wu</h1>
+        <p class="profile-role">RA / Incoming Ph.D. @ HKUST(GZ)</p>
+        <p class="profile-affil">
+          <a href="https://dsa.hkust-gz.edu.cn/">Data Science and Analytics Thrust</a><br>
+          <a href="https://infh.hkust-gz.edu.cn/">Information Hub</a><br>
+          <a href="https://www.hkust-gz.edu.cn/">HKUST (Guangzhou)</a>
+        </p>
+      </div>
+
+      <ul class="social-list" aria-label="Contact and academic profiles">
+        <li class="social-item">
+          <a class="social-link" href="mailto:siyangw.physics@gmail.com">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span>Email</span>
+          </a>
+          <button class="copy-btn" type="button" data-copy="siyangw.physics@gmail.com" aria-label="Copy email address">Copy</button>
+        </li>
+        <li class="social-item">
+          <a class="social-link" href="https://orcid.org/0009-0008-3383-6089" rel="me">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2ZM8.38 16.82H6.84V9.56h1.54Zm-.77-8.21a.93.93 0 1 1 .93-.93.93.93 0 0 1-.93.93Zm9.2 6.53a3.69 3.69 0 0 1-3.44 1.68h-3V9.56h3.19a3.53 3.53 0 0 1 3.56 3.63 3.74 3.74 0 0 1-.31 1.95Zm-1.26-1.92a2.24 2.24 0 0 0-2.29-2.35h-1.48v4.64h1.54a2.19 2.19 0 0 0 2.23-2.29Z"/></svg>
+            <span>ORCID</span>
+          </a>
+        </li>
+        <li class="social-item">
+          <a class="social-link" href="https://github.com/Siyang-Wu" rel="me">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/></svg>
+            <span>GitHub</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
 
     <!-- ==================== Main Content ==================== -->
-    <main>
-      <!-- 1. Overview -->
-      <section id="overview">
-        <h2>Welcome.</h2>
-        <p class="intro">
-          I am Siyang Wu, a Research Assistant in the Data Science and Analytics (DSA) Thrust at The Hong Kong University of Science and Technology (Guangzhou), HKUST(GZ).
-        </p>
+    <main class="content">
+      <!-- 1. Welcome -->
+      <section id="welcome">
+        <h2>Welcome</h2>
         <p>
-          My research interests lie in quantum optimization algorithms and graphical models for quantum decoding. I am particularly interested in using factor graphs to represent and study quantum decoding problems.
+          I am Siyang Wu, a Research Assistant in the Data Science and Analytics (DSA) Thrust at The Hong Kong University of Science and Technology (Guangzhou), HKUST(GZ), advised by <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page?id=703">Prof. Yuwen Huang</a>.
+        </p>
+        <p>My research interests include:</p>
+        <ul class="interest-list">
+          <li>
+            <strong>Graphical models for quantum decoding.</strong> Using factor-graph and normal-factor-graph representations and inference methods to formulate and study quantum decoding problems.
+          </li>
+          <li>
+            <strong>Quantum optimization algorithms.</strong> Developing graph-structured formulations and algorithmic frameworks for quantum optimization.
+          </li>
+        </ul>
+        <p>
+          Feel free to reach out via <a href="mailto:siyangw.physics@gmail.com">email</a> for academic discussions and collaborations.
         </p>
       </section>
 
-      <!-- 2. Research Interests -->
-      <section id="research">
-        <h2>Research interests</h2>
-        <ul class="interests">
-          <li>Quantum Optimization Algorithms</li>
-          <li>Graphical Models for Quantum Decoding</li>
-        </ul>
-      </section>
-
-      <!-- 3. Publications (Grouped into Doctoral vs. Master's tracks once papers are added) -->
+      <!-- 2. Publications -->
       <section id="publications">
         <h2>Publications</h2>
 
-        <!-- Remove empty-note once the first preprint or paper is added.
-             When both Doctoral and Master's papers exist, keep them separated in the two track-groups below. -->
+        <!-- Remove empty-note once the first preprint or paper is added. -->
         <p class="empty-note">No publications yet.</p>
 
         <!--
@@ -153,15 +184,23 @@
             Quantum Decoding &amp; Optimization · HKUST(GZ)
             <span>2026 – Present</span>
           </h3>
-          <article class="pub-item">
-            <div class="item-meta">
-              <span class="badge badge-preprint">Preprint</span>
+          <article class="paper-box">
+            <div class="paper-thumb">
+              <span class="paper-badge">Preprint 2027</span>
+              <img src="assets/img/paper-denfg.png" alt="Overview figure">
             </div>
-            <h3>Paper Title</h3>
-            <p class="authors"><strong>Siyang Wu</strong>, ...</p>
-            <p class="venue"><em>arXiv preprint</em>, 2027</p>
-            <div class="item-links">
-              <a class="pill-link" href="https://arxiv.org/abs/...">arXiv ↗</a>
+            <div class="paper-body">
+              <h4 class="paper-title"><a href="https://arxiv.org/abs/...">Paper Title</a></h4>
+              <p class="authors"><strong>Siyang Wu</strong>, Yuwen Huang</p>
+              <p class="venue"><em>arXiv preprint</em>, 2027</p>
+              <ul class="paper-points">
+                <li>One-sentence summary of the core contribution.</li>
+              </ul>
+              <div class="item-links">
+                <a class="pill-link" href="https://arxiv.org/abs/...">arXiv ↗</a>
+                <button class="pill-link bib-toggle" type="button" aria-expanded="false">BibTeX</button>
+              </div>
+              <pre class="bibtex-box" hidden><code>@article{wu2027...}</code></pre>
             </div>
           </article>
         </div>
@@ -170,47 +209,45 @@
         <!--
         ======================================================================
         GROUP B: Master's Research (Shandong University)
+        When the Master's QML paper is published, uncomment this block, place
+        its figure in assets/img/, and move the two conference talks into the
+        attached .paper-subtalks block below (removing #presentations if empty).
         ======================================================================
         <div class="track-group">
           <h3 class="track-group-title">
-            Quantum Machine Learning in High-Energy Physics · Master’s Research
+            Master’s Research · Shandong University
             <span>2023 – 2026</span>
           </h3>
-          <article class="pub-item">
-            <div class="item-meta">
-              <span class="badge badge-venue">Journal</span>
+          <article class="paper-box">
+            <div class="paper-thumb">
+              <span class="paper-badge">Journal 2027</span>
+              <img src="assets/img/paper-zc3900.png" alt="QSVM analysis of Zc(3900) at BESIII">
             </div>
-            <h3>Paper Title</h3>
-            <p class="authors"><strong>Siyang Wu</strong>, ...</p>
-            <p class="venue"><em>Journal Name</em>, 2027</p>
-            <div class="item-links">
-              <a class="pill-link" href="https://doi.org/...">Paper ↗</a>
+            <div class="paper-body">
+              <h4 class="paper-title"><a href="https://doi.org/...">Paper Title</a></h4>
+              <p class="authors"><strong>Siyang Wu</strong>, ...</p>
+              <p class="venue"><em>Journal Name</em>, 2027</p>
+              <ul class="paper-points">
+                <li>Evaluates Quantum Support Vector Machine (QSVM) signal extraction for Z<sub>c</sub>(3900) at BESIII across simulators and quantum hardware.</li>
+              </ul>
+              <div class="paper-subtalks">
+                <div class="paper-subtalks-label">Associated conference presentations:</div>
+                <ul>
+                  <li><strong>CHEP 2026</strong> (Oral, May 2026, Thailand): <a href="https://indico.cern.ch/event/1471803/contributions/6968212/">Abstract &amp; materials ↗</a></li>
+                  <li><strong>ACAT 2025</strong> (Poster, Sep 2025, Germany): <a href="https://indico.cern.ch/event/1488410/contributions/6561456/">Abstract &amp; poster ↗</a></li>
+                </ul>
+              </div>
             </div>
           </article>
         </div>
         -->
       </section>
 
-      <!-- 4. Conference Presentations -->
+      <!-- 3. Conference Presentations -->
       <section id="presentations">
         <h2>Conference presentations</h2>
 
-        <!--
-        GROUP A: Uncomment when adding HKUST(GZ) conference presentations
         <div class="track-group">
-          <h3 class="track-group-title">
-            Quantum Decoding &amp; Optimization · HKUST(GZ)
-            <span>2026 – Present</span>
-          </h3>
-        </div>
-        -->
-
-        <div class="track-group">
-          <h3 class="track-group-title">
-            Master’s Research · Shandong University
-            <span>2023 – 2026</span>
-          </h3>
-
           <article class="talk-item">
             <div class="item-meta">
               <span class="badge badge-venue">CHEP 2026</span>
@@ -237,9 +274,9 @@
         </div>
       </section>
 
-      <!-- 5. Education & Experience -->
+      <!-- 4. Education and Appointments -->
       <section id="education">
-        <h2>Education &amp; appointments</h2>
+        <h2>Education and appointments</h2>
 
         <div class="timeline">
           <div class="entry">
@@ -268,35 +305,38 @@
         </div>
       </section>
 
+      <!-- 5. Honors and Awards -->
+      <section id="honors">
+        <h2>Honors and awards</h2>
+        <ul class="honor-list">
+          <li>
+            <span class="honor-date">Jun 2023</span>
+            <span>Certificate of Honor, Taishan College, Shandong University</span>
+          </li>
+          <li>
+            <span class="honor-date">Dec 2020</span>
+            <span>First Prize, The 12<sup>th</sup> Chinese Mathematics Competition (Non-Mathematics Major)</span>
+          </li>
+          <li>
+            <span class="honor-date">Dec 2020</span>
+            <span>Second Prize, Shandong Provincial College Student Physics Competition</span>
+          </li>
+          <li>
+            <span class="honor-date">Nov 2019</span>
+            <span>Second Prize, The 11<sup>th</sup> Chinese Mathematics Competition (Non-Mathematics Major)</span>
+          </li>
+        </ul>
+      </section>
+
       <!-- 6. About Me -->
       <section id="about">
         <h2>About me</h2>
         <p>
-          My academic background spans chemistry and physics. In high school, I participated in the Chinese Chemistry Olympiad. I began my undergraduate studies at Taishan College, Shandong University as a chemistry major with an initial interest in theoretical chemistry, before switching to physics in my second year. During my master’s studies, I worked on applications of quantum machine learning (QML) to high-energy physics data analysis.
+          My earlier academic background spans chemistry and physics. In high school, I participated in the Chinese Chemistry Olympiad. I began my undergraduate studies at Taishan College, Shandong University as a chemistry major with an initial interest in theoretical chemistry, before switching to physics in my second year. During my master’s studies, I worked on applications of quantum machine learning (QML) to high-energy physics data analysis.
         </p>
       </section>
 
-      <!-- 7. Contact -->
-      <section id="contact">
-        <h2>Contact</h2>
-        <div class="contact-list">
-          <p class="contact-row">
-            <span class="contact-label">Email</span>
-            <a href="mailto:siyangw.physics@gmail.com">siyangw.physics@gmail.com</a>
-            <button class="copy-btn" type="button" data-copy="siyangw.physics@gmail.com" aria-label="Copy email address">Copy</button>
-          </p>
-          <p class="contact-row">
-            <span class="contact-label">ORCID</span>
-            <a href="https://orcid.org/0009-0008-3383-6089" rel="me">0009-0008-3383-6089 ↗</a>
-          </p>
-          <p class="contact-row">
-            <span class="contact-label">GitHub</span>
-            <a href="https://github.com/Siyang-Wu" rel="me">github.com/Siyang-Wu ↗</a>
-          </p>
-        </div>
-      </section>
-
-      <footer>
+      <footer class="site-footer">
         <span>© Siyang Wu</span>
         <span>Hosted on GitHub Pages</span>
       </footer>

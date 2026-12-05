@@ -1,7 +1,8 @@
 /**
- * Progressive enhancements for Siyang Wu's Academic Homepage:
+ * Progressive enhancements for Siyang Wu's Academic Homepage & future subpages:
  * 1. Palette switcher (UST Blue / UST Gold / SDU Red) + Light/Dark mode toggle
- * 2. Sidebar scrollspy (highlights current section while scrolling)
+ * 2. Topbar scrollspy (highlights current section while scrolling on main page;
+ *    safely skips scrollspy on standalone subpages without in-page #anchors)
  * 3. BibTeX collapsible drawer & one-click email copy helper
  */
 (function () {
@@ -83,10 +84,10 @@
   }
 
   /* ------------------------------------------------------------------
-     2. Sidebar Scrollspy (Active Section Highlighting)
+     2. Topbar Scrollspy (Active Section Highlighting on Main Page)
      ------------------------------------------------------------------ */
   var navLinks = Array.prototype.slice.call(
-    document.querySelectorAll(".site-nav a[href^='#']")
+    document.querySelectorAll(".topbar-nav a[href^='#']")
   );
   var sections = navLinks
     .map(function (link) {
@@ -109,7 +110,7 @@
 
   function updateScrollspy() {
     if (!sections.length) return;
-    var scrollPos = window.scrollY + 130;
+    var scrollPos = window.scrollY + 115;
     var reachedBottom =
       window.innerHeight + Math.ceil(window.scrollY) >=
       document.documentElement.scrollHeight - 24;
@@ -128,22 +129,24 @@
     setActiveSection(currentId);
   }
 
-  var ticking = false;
-  window.addEventListener(
-    "scroll",
-    function () {
-      if (!ticking) {
-        window.requestAnimationFrame(function () {
-          updateScrollspy();
-          ticking = false;
-        });
-        ticking = true;
-      }
-    },
-    { passive: true }
-  );
-  window.addEventListener("resize", updateScrollspy, { passive: true });
-  updateScrollspy();
+  if (sections.length) {
+    var ticking = false;
+    window.addEventListener(
+      "scroll",
+      function () {
+        if (!ticking) {
+          window.requestAnimationFrame(function () {
+            updateScrollspy();
+            ticking = false;
+          });
+          ticking = true;
+        }
+      },
+      { passive: true }
+    );
+    window.addEventListener("resize", updateScrollspy, { passive: true });
+    updateScrollspy();
+  }
 
   /* ------------------------------------------------------------------
      3. BibTeX Toggle & Clipboard Copy Helpers
